@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{725F3F1C-3ADA-5CD5-898F-9E5BC4541F61}
 AppName=SkillMouse
 AppVersion={#AppVersion}
 AppVerName=SkillMouse {#AppVersion}
